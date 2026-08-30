@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONSÓRCIO+ | Especialista em Consórcio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="logo"><i class="fa-solid fa-handshake"></i> CONSÓRCIO<span>+</span></div>
+  <nav id="menu">
+    <a href="#inicio">Início</a>
+    <a href="#modelos">Modelos</a>
+    <a href="#vantagens">Vantagens</a>
+    <a href="#simulacao">Simulação</a>
+  </nav>
+  <button class="menu-mobile" onclick="abrirMenu()"><i class="fa-solid fa-bars"></i></button>
+</header>
+
+<section class="carousel" id="inicio">
+  <div class="slide ativo">
+    <div class="slide-conteudo">
+      <p class="mini">💼 ESPECIALISTA EM</p>
+      <h1>CONSÓRCIO</h1>
+      <h2>🏠 Imóveis</h2>
+      <h2>🚗 Veículos</h2>
+      <h2>💰 Investimentos</h2>
+      <p>📊 Planejamento inteligente sem juros</p>
+      <a href="#simulacao" class="botao">📲 SIMULAÇÃO PERSONALIZADA</a>
+    </div>
+  </div>
+
+  <div class="slide">
+    <div class="slide-conteudo">
+      <p class="mini">REALIZE SEUS SONHOS</p>
+      <h1>SEU IMÓVEL</h1>
+      <p>Planeje a compra da sua casa, apartamento ou terreno.</p>
+      <a href="#modelos" class="botao">VER MODELOS</a>
+    </div>
+  </div>
+
+  <div class="slide">
+    <div class="slide-conteudo">
+      <p class="mini">CONQUISTE MAIS</p>
+      <h1>SEU VEÍCULO</h1>
+      <p>Carros, motos, caminhões e muito mais para você.</p>
+      <a href="#simulacao" class="botao">SIMULAR AGORA</a>
+    </div>
+  </div>
+
+  <button class="anterior" onclick="mudarSlide(-1)">❮</button>
+  <button class="proximo" onclick="mudarSlide(1)">❯</button>
+  <div class="pontos"><span class="ponto ativo-ponto"></span><span class="ponto"></span><span class="ponto"></span></div>
+</section>
+
+<section class="intro">
+  <h2>CONHEÇA NOSSOS</h2>
+  <h1>MODELOS DE CONSÓRCIO</h1>
+  <p>Escolha o modelo que mais combina com seus objetivos.</p>
+</section>
+
+<section class="modelos" id="modelos">
+  <div class="filtros">
+    <button class="filtro ativo-filtro" onclick="filtrar('todos', this)">TODOS</button>
+    <button class="filtro" onclick="filtrar('imoveis', this)">IMÓVEIS</button>
+    <button class="filtro" onclick="filtrar('veiculos', this)">VEÍCULOS</button>
+    <button class="filtro" onclick="filtrar('investimentos', this)">INVESTIMENTOS</button>
+    <button class="filtro" onclick="filtrar('servicos', this)">SERVIÇOS</button>
+  </div>
+
+  <div class="grid-modelos">
+
+    <article class="card imoveis">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Casa moderna">
+      <div class="card-texto"><h3>IMÓVEL RESIDENCIAL</h3><p>Conquiste sua casa dos sonhos com parcelas planejadas.</p><button onclick="simular('Imóvel Residencial')">Saiba mais</button></div>
+    </article>
+
+    <article class="card imoveis">
+      <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80" alt="Prédio comercial">
+      <div class="card-texto"><h3>IMÓVEL COMERCIAL</h3><p>Invista no seu negócio com planejamento.</p><button onclick="simular('Imóvel Comercial')">Saiba mais</button></div>
+    </article>
+
+    <article class="card imoveis">
+      <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="Terreno">
+      <div class="card-texto"><h3>TERRENO</h3><p>O primeiro passo para construir seu futuro.</p><button onclick="simular('Terreno')">Saiba mais</button></div>
+    </article>
+
+    <article class="card servicos">
+      <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" alt="Reforma">
+      <div class="card-texto"><h3>REFORMA E CONSTRUÇÃO</h3><p>Faça reformas com planejamento e economia.</p><button onclick="simular('Reforma e Construção')">Saiba mais</button></div>
+    </article>
+
+    <article class="card veiculos">
+      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80" alt="Carro">
+      <div class="card-texto"><h3>CARRO</h3><p>Modelos novos ou seminovos para você.</p><button onclick="simular('Carro')">Saiba mais</button></div>
+    </article>
+
+    <article class="card veiculos">
+      <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80" alt="Moto">
+      <div class="card-texto"><h3>MOTO</h3><p>Mobilidade e liberdade sobre duas rodas.</p><button onclick="simular('Moto')">Saiba mais</button></div>
+    </article>
+
+    <article class="card veiculos">
+      <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=900&q=80" alt="Caminhão">
+      <div class="card-texto"><h3>CAMINHÃO</h3><p>Para o trabalho que move seus projetos.</p><button onclick="simular('Caminhão')">Saiba mais</button></div>
+    </article>
+
+    <article class="card veiculos">
+      <img src="https://images.unsplash.com/photo-1592982537447-6f2a6a0d0c10?auto=format&fit=crop&w=900&q=80" alt="Máquina agrícola">
+      <div class="card-texto"><h3>MÁQUINAS AGRÍCOLAS</h3><p>Invista no campo e aumente sua produção.</p><button onclick="simular('Máquinas Agrícolas')">Saiba mais</button></div>
+    </article>
+
+    <article class="card servicos">
+      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Serviços">
+      <div class="card-texto"><h3>CONSÓRCIO DE SERVIÇOS</h3><p>Educação, viagens, festas e muito mais.</p><button onclick="simular('Serviços')">Saiba mais</button></div>
+    </article>
+
+    <article class="card investimentos">
+      <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80" alt="Energia solar">
+      <div class="card-texto"><h3>ENERGIA SOLAR</h3><p>Invista em sustentabilidade e economia.</p><button onclick="simular('Energia Solar')">Saiba mais</button></div>
+    </article>
+
+    <article class="card investimentos">
+      <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=900&q=80" alt="Investimentos">
+      <div class="card-texto"><h3>INVESTIMENTOS</h3><p>Planeje seu futuro e fortaleça seu patrimônio.</p><button onclick="simular('Investimentos')">Saiba mais</button></div>
+    </article>
+
+    <article class="card veiculos">
+      <img src="https://images.unsplash.com/photo-1562281302-809108fd533c?auto=format&fit=crop&w=900&q=80" alt="Lancha">
+      <div class="card-texto"><h3>LANCHAS E BARCOS</h3><p>Viva momentos inesquecíveis com liberdade.</p><button onclick="simular('Lanchas e Barcos')">Saiba mais</button></div>
+    </article>
+
+  </div>
+</section>
+
+<section class="vantagens" id="vantagens">
+  <h2>POR QUE ESCOLHER O CONSÓRCIO?</h2>
+  <div class="vantagens-grid">
+    <div><i class="fa-solid fa-percent"></i><h3>SEM JUROS</h3><p>Uma alternativa inteligente e econômica.</p></div>
+    <div><i class="fa-solid fa-calendar-days"></i><h3>PLANEJAMENTO</h3><p>Organize seus objetivos e sonhos.</p></div>
+    <div><i class="fa-solid fa-people-group"></i><h3>FLEXIBILIDADE</h3><p>Planos que se adaptam à sua realidade.</p></div>
+    <div><i class="fa-solid fa-chart-line"></i><h3>INVESTIMENTO</h3><p>Construa patrimônio com segurança.</p></div>
+    <div><i class="fa-solid fa-headset"></i><h3>ATENDIMENTO</h3><p>Especialistas prontos para ajudar.</p></div>
+  </div>
+</section>
+
+<section class="simulacao" id="simulacao">
+  <div class="imagem-simulacao">
+    <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=80" alt="Família planejando o futuro">
+  </div>
+  <div class="form-area">
+    <h2>FAÇA SUA SIMULAÇÃO PERSONALIZADA</h2>
+    <p>Preencha os dados e receba sua simulação sem compromisso!</p>
+    <form id="formulario">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="tel" id="telefone" placeholder="WhatsApp" required>
+      <select id="tipo">
+        <option value="">Tipo de interesse</option>
+        <option>Imóveis</option>
+        <option>Veículos</option>
+        <option>Investimentos</option>
+        <option>Serviços</option>
+      </select>
+      <input type="number" id="valor" placeholder="Valor desejado (R$)">
+      <button type="submit">QUERO SIMULAR <i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div><h2>🤝 CONSÓRCIO<span>+</span></h2><p>Ajudamos você a conquistar seus objetivos com planejamento inteligente.</p></div>
+    <div><h3>LINKS RÁPIDOS</h3><a href="#inicio">Início</a><a href="#modelos">Modelos</a><a href="#vantagens">Vantagens</a><a href="#simulacao">Simulação</a></div>
+    <div><h3>CONSÓRCIOS</h3><p>Imóveis</p><p>Veículos</p><p>Investimentos</p><p>Serviços</p></div>
+    <div><h3>FALE CONOSCO</h3><p>Simulação personalizada.</p><a class="whatsapp" href="#simulacao">📲 FALE NO WHATSAPP</a></div>
+  </div>
+  <div class="copy">© 2026 CONSÓRCIO+. Todos os direitos reservados.</div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
